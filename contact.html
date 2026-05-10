@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | SmileCare</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<div class="form-toast" id="contactToast">Your message has been sent successfully.</div>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-content">
+      <p>We’re Here to Help With Appointments, Questions, and Dental Support</p>
+      <a href="booking.html">Book Your Visit</a>
+    </div>
+  </div>
+
+  <div id="navbar"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero contact-hero">
+    <div class="container page-hero-content reveal-up">
+      <span class="section-badge">Contact SmileCare</span>
+      <h1>Get in Touch With Our Friendly Dental Team</h1>
+      <p>
+        Whether you want to book an appointment, ask a question, or speak with our clinic staff,
+        we’re here to help you with clear and friendly support.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Cards -->
+  <section class="contact-cards-section section-space">
+    <div class="container contact-cards-grid">
+      <div class="contact-card reveal-up">
+        <div class="contact-icon">📞</div>
+        <h3>Call Us</h3>
+        <p>Speak directly with our clinic team for appointments and urgent questions.</p>
+        <a href="tel:+491234567890">+49 123 456 7890</a>
+      </div>
+
+      <div class="contact-card reveal-up">
+        <div class="contact-icon">✉️</div>
+        <h3>Email Us</h3>
+        <p>Send us your questions and our team will reply as soon as possible.</p>
+        <a href="mailto:hello@smilecare.com">hello@smilecare.com</a>
+      </div>
+
+      <div class="contact-card reveal-up">
+        <div class="contact-icon">📍</div>
+        <h3>Visit Clinic</h3>
+        <p>Find us at our modern and welcoming dental clinic location.</p>
+        <span>123 Dental Street, City Center</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form + Hours -->
+  <section class="contact-main section-space">
+    <div class="container contact-main-grid">
+      <div class="contact-form-card reveal-left">
+        <div class="form-heading">
+          <span class="mini-badge">Send a Message</span>
+          <h2>We’d Love to Hear From You</h2>
+          <p>
+            Fill in the form below and our team will contact you to help with your inquiry or appointment request.
+          </p>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Enter your full name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email address" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Enter your phone number" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Enter subject" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="7" placeholder="Write your message here"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+        </form>
+      </div>
+
+      <aside class="contact-sidebar reveal-right">
+        <div class="sidebar-card">
+          <span class="mini-badge">Clinic Hours</span>
+          <h3>Opening Times</h3>
+          <ul class="hours-list">
+            <li><strong>Monday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Tuesday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Wednesday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Thursday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Friday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Saturday:</strong> 9:00 AM - 4:00 PM</li>
+            <li><strong>Sunday:</strong> Closed</li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <span class="mini-badge">Quick Info</span>
+          <h3>Patient Support</h3>
+          <p>
+            For appointment bookings, treatment questions, or dental concerns,
+            our clinic team is available during working hours to assist you.
+          </p>
+        </div>
+
+        <div class="sidebar-card">
+          <span class="mini-badge">Emergency Care</span>
+          <h3>Urgent Dental Needs</h3>
+          <p>
+            If you are experiencing urgent dental pain or a treatment emergency,
+            please call the clinic directly for immediate guidance.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section section-space">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-badge">Find Our Clinic</span>
+        <h2>Conveniently Located for Easy Visits</h2>
+        <p>
+          Our clinic is easy to reach and designed to provide a calm, modern environment for every patient.
+        </p>
+      </div>
+
+      <div class="map-wrapper reveal-up">
+        <iframe
+          src="https://www.google.com/maps?q=Berlin&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="contact-cta">
+    <div class="container contact-cta-box reveal-up">
+      <div class="contact-cta-text">
+        <span class="section-badge light-badge">Ready to Visit?</span>
+        <h2>Book Your Appointment and Let Us Care for Your Smile</h2>
+        <p>
+          Reach out today to schedule your visit, ask a question, or learn more about our treatments and care approach.
+        </p>
+      </div>
+
+      <div class="contact-cta-buttons">
+        <a href="booking.html" class="btn btn-white">Book Appointment</a>
+        <a href="tel:+491234567890" class="btn btn-outline-white">Call Now</a>
+      </div>
+    </div>
+  </section>
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  <div id="footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

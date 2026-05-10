@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | SmileCare</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/booking.css" />
+</head>
+<div class="form-toast" id="bookingToast">Your appointment request has been sent successfully.</div>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-content">
+      <p>Book Your Dental Appointment With Our Trusted Specialists</p>
+      <a href="contact.html">Need Help?</a>
+    </div>
+  </div>
+
+  <div id="navbar"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero booking-hero">
+    <div class="container page-hero-content reveal-up">
+      <span class="section-badge">Book Appointment</span>
+      <h1>Schedule Your Visit in a Simple, Comfortable Way</h1>
+      <p>
+        Choose your preferred appointment details and our team will get in touch to confirm your visit,
+        guide you through the next steps, and answer any questions you may have.
+      </p>
+    </div>
+  </section>
+
+  <!-- Booking Layout -->
+  <section class="booking-section section-space">
+    <div class="container booking-grid">
+      <div class="booking-form-card reveal-left">
+        <div class="form-heading">
+          <span class="mini-badge">Appointment Form</span>
+          <h2>Request Your Visit</h2>
+          <p>
+            Fill in your details below and we’ll contact you to confirm availability and treatment preferences.
+          </p>
+        </div>
+
+        <form class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="Enter your full name" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Enter your phone number" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email address" />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Treatment Type</label>
+              <select id="service">
+                <option value="">Select a treatment</option>
+                <option>General Checkup</option>
+                <option>Teeth Cleaning</option>
+                <option>Teeth Whitening</option>
+                <option>Orthodontics</option>
+                <option>Dental Implants</option>
+                <option>Cosmetic Consultation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" />
+            </div>
+
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time">
+                <option value="">Select time</option>
+                <option>08:00 AM</option>
+                <option>09:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>01:00 PM</option>
+                <option>02:00 PM</option>
+                <option>03:00 PM</option>
+                <option>04:00 PM</option>
+                <option>05:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="doctor">Preferred Doctor</label>
+            <select id="doctor">
+              <option value="">Select a doctor</option>
+              <option>Dr. Olivia Carter</option>
+              <option>Dr. Ethan Brooks</option>
+              <option>Dr. Sophia Reed</option>
+              <option>No Preference</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" rows="6" placeholder="Tell us briefly about your concern or what kind of appointment you need"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn">Request Appointment</button>
+        </form>
+      </div>
+
+      <aside class="booking-sidebar reveal-right">
+        <div class="sidebar-card contact-card">
+          <span class="mini-badge">Clinic Hours</span>
+          <h3>Opening Times</h3>
+          <ul>
+            <li><strong>Monday - Friday:</strong> 8:00 AM - 7:00 PM</li>
+            <li><strong>Saturday:</strong> 9:00 AM - 4:00 PM</li>
+            <li><strong>Sunday:</strong> Closed</li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card help-card">
+          <span class="mini-badge">Need Assistance?</span>
+          <h3>Contact Our Team</h3>
+          <p>Our staff can help you choose the right appointment and answer booking-related questions.</p>
+          <div class="sidebar-contact-list">
+            <p><strong>Phone:</strong> +49 123 456 7890</p>
+            <p><strong>Email:</strong> hello@smilecare.com</p>
+          </div>
+        </div>
+
+        <div class="sidebar-card emergency-card">
+          <span class="mini-badge">Important</span>
+          <h3>Emergency Dental Support</h3>
+          <p>
+            For urgent dental issues, please call our clinic directly so we can assist you as quickly as possible.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Booking Steps -->
+  <section class="booking-steps section-space">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-badge">How It Works</span>
+        <h2>Simple Steps to Confirm Your Appointment</h2>
+        <p>
+          We keep the booking process clear and easy so you know exactly what happens next.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal-up">
+          <div class="step-number">01</div>
+          <h3>Submit Request</h3>
+          <p>Choose your preferred date, treatment type, and contact details through the form.</p>
+        </div>
+
+        <div class="step-card reveal-up">
+          <div class="step-number">02</div>
+          <h3>We Confirm Details</h3>
+          <p>Our team will review availability and contact you to confirm your appointment slot.</p>
+        </div>
+
+        <div class="step-card reveal-up">
+          <div class="step-number">03</div>
+          <h3>Visit the Clinic</h3>
+          <p>Arrive for your appointment and receive care in a welcoming, modern clinic environment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reassurance CTA -->
+  <section class="booking-cta">
+    <div class="container booking-cta-box reveal-up">
+      <div class="booking-cta-text">
+        <span class="section-badge light-badge">Start Today</span>
+        <h2>Take the First Step Toward a Healthier, More Confident Smile</h2>
+        <p>
+          Whether it’s a routine checkup or a full treatment consultation, our team is ready to help
+          you move forward with comfort and clarity.
+        </p>
+      </div>
+
+      <div class="booking-cta-buttons">
+        <a href="tel:+491234567890" class="btn btn-white">Call Clinic</a>
+        <a href="contact.html" class="btn btn-outline-white">Contact Us</a>
+      </div>
+    </div>
+  </section>
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  <div id="footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

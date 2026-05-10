@@ -1,0 +1,306 @@
+/* ================================
+   PAGE HERO
+================================ */
+.page-hero {
+  padding: 100px 0 90px;
+  background:
+    radial-gradient(circle at top left, rgba(86, 204, 242, 0.18), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(47, 128, 237, 0.12), transparent 26%),
+    #F8FBFF;
+  text-align: center;
+}
+
+.page-hero-content {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.page-hero-content h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.12;
+  color: var(--dark);
+  margin-bottom: 18px;
+}
+
+.page-hero-content p {
+  color: var(--text-light);
+  font-size: 1.05rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ================================
+   TEAM SECTION
+================================ */
+.team-section {
+  background: #ffffff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.team-card {
+  background: var(--white);
+  border: 1px solid rgba(47, 128, 237, 0.08);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 16px 42px rgba(16, 42, 67, 0.08);
+  transition: all 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 24px 52px rgba(16, 42, 67, 0.12);
+}
+
+.team-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.team-info {
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-grow: 1;
+}
+
+.doctor-role {
+  display: inline-block;
+  width: fit-content;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(47, 128, 237, 0.10);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.team-info h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: var(--dark);
+}
+
+.team-info p {
+  color: var(--text-light);
+  font-size: 0.97rem;
+}
+
+.doctor-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.doctor-meta span {
+  color: var(--dark);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.doctor-link {
+  margin-top: auto;
+  color: var(--primary);
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.doctor-link:hover {
+  color: var(--primary-dark);
+  transform: translateX(3px);
+}
+
+/* ================================
+   SPECIALTIES STRIP
+================================ */
+.specialties-strip {
+  padding: 30px 0;
+  background: #F5FAFF;
+}
+
+.specialties-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.specialty-box {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(47, 128, 237, 0.08);
+  border-radius: 22px;
+  padding: 24px 20px;
+  box-shadow: 0 12px 26px rgba(16, 42, 67, 0.06);
+  transition: all 0.3s ease;
+}
+
+.specialty-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 34px rgba(16, 42, 67, 0.10);
+}
+
+.specialty-box h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.08rem;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.specialty-box p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* ================================
+   DOCTOR VALUES
+================================ */
+.doctor-values {
+  background: #ffffff;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.values-content h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.18;
+  margin-bottom: 18px;
+  color: var(--dark);
+}
+
+.values-content > p {
+  color: var(--text-light);
+  margin-bottom: 28px;
+  max-width: 580px;
+}
+
+.values-list {
+  display: grid;
+  gap: 18px;
+}
+
+.value-item {
+  background: #F9FCFF;
+  border: 1px solid rgba(47, 128, 237, 0.08);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: 0 10px 24px rgba(16, 42, 67, 0.05);
+}
+
+.value-item h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.value-item p {
+  color: var(--text-light);
+}
+
+.values-image img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 20px 46px rgba(16, 42, 67, 0.10);
+}
+
+/* ================================
+   CTA
+================================ */
+.doctor-cta {
+  padding: 0 0 100px;
+  background: #F8FBFF;
+}
+
+.doctor-cta-box {
+  background:
+    radial-gradient(circle at top right, rgba(255,255,255,0.18), transparent 28%),
+    linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--white);
+  border-radius: 36px;
+  padding: 58px 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  box-shadow: 0 28px 65px rgba(47, 128, 237, 0.24);
+}
+
+.doctor-cta-text h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.doctor-cta-text p {
+  color: rgba(255, 255, 255, 0.90);
+  max-width: 620px;
+}
+
+.doctor-cta-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 1100px) {
+  .team-grid,
+  .specialties-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid,
+  .doctor-cta-box {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .values-image img {
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 80px 0 70px;
+  }
+
+  .team-grid,
+  .specialties-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-image img {
+    height: 280px;
+  }
+
+  .doctor-cta-box {
+    padding: 40px 28px;
+  }
+
+  .doctor-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
